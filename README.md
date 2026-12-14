@@ -29,13 +29,7 @@ Graduando em **Engenharia Elétrica na UFPE** e **Técnico em Redes**. Gosto de 
 
 **Áreas:** Machine Learning · Deep Learning · MLOps · Big Data · Sistemas embarcados · Redes industriais · RAG e agentes de IA
 
-## Projetos em destaque
-
-- [**Nome do projeto**](link): uma linha dizendo o que faz e com o que foi feito.
-- [**Nome do projeto**](link): uma linha dizendo o que faz e com o que foi feito.
-- [**Nome do projeto**](link): uma linha dizendo o que faz e com o que foi feito.
-
 ## Contato
 
-- LinkedIn: [seu-perfil](https://www.linkedin.com/in/seu-perfil)
-- E-mail: seu-email@exemplo.com
+- LinkedIn: [seu-perfil]([https://www.linkedin.com/in/seu-perfil](http://www.linkedin.com/in/yangclima))
+- E-mail: yangclima@gmail.com
