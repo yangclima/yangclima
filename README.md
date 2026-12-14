@@ -31,5 +31,5 @@ Graduando em **Engenharia Elétrica na UFPE** e **Técnico em Redes**. Gosto de 
 
 ## Contato
 
-- LinkedIn: [seu-perfil]([https://www.linkedin.com/in/seu-perfil](http://www.linkedin.com/in/yangclima))
+- LinkedIn: [Yan Lima](http://www.linkedin.com/in/yangclima)
 - E-mail: yangclima@gmail.com
